@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "jevrev"
+version = "0.3.0"
+description = "Narrow a literature review with Jev: typed, calibrated relevance judgments over abstracts and paragraphs."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["systematic-review", "literature-review", "screening", "typesafe", "jev"]
+dependencies = ["typesafe-sdk==0.7.0", "pyyaml>=6.0", "httpx>=0.27", "pypdf>=4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+jevrev = "jevrev.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["jevrev"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

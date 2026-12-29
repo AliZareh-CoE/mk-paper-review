@@ -1,0 +1,9 @@
+{
+ "latex": "example/paper",
+ "main": "main.tex",
+ "brief": "example/brief.md",
+ "papers": "example/papers",
+ "venue": "IEEE Access",
+ "local_only": "off",
+ "slug": "example"
+}

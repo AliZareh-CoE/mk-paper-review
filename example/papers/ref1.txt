@@ -1,0 +1,31 @@
+Internal Technical Note 7. Window length for variance tracking on stationary temperature data. (Synthetic text written for this example.)
+
+1. Purpose. We asked how long a sliding window must be before its variance estimate matches the estimate computed from the full stream.
+2. Data. Stationary simulated temperature streams of 10000 samples each.
+3. Finding. A window of 64 samples did NOT match the full-stream estimate: its mean squared error was about eleven times larger. Only windows of 1024 samples or more came within ten percent of the full-stream accuracy.
+4. Recommendation. Do not use a 64-sample window when full-stream accuracy is needed.
+
+Appendix run 1: stream 1 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 2: stream 2 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 3: stream 3 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 4: stream 4 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 5: stream 5 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 6: stream 6 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 7: stream 7 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 8: stream 8 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 9: stream 9 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 10: stream 10 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 11: stream 11 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 12: stream 12 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 13: stream 13 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 14: stream 14 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 15: stream 15 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 16: stream 16 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 17: stream 17 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 18: stream 18 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 19: stream 19 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 20: stream 20 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 21: stream 21 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 22: stream 22 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 23: stream 23 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
+Appendix run 24: stream 24 was processed with windows of 64, 256 and 1024 samples; the ordering of the errors was the same as in section 3, with the shortest window clearly worst.
